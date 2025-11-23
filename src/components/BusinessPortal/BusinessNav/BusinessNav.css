@@ -1,0 +1,57 @@
+.business__navbar {
+  height: 92px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f3f3f3;
+  /* background-color: beige; */
+}
+
+.business__navbar-logo {
+  margin-left: 2.25rem;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.business__navbar-logo > img {
+  width: 3rem;
+}
+
+.business__navbar-logo > span {
+  font-size: 24px;
+  font-weight: 800;
+  background: none;
+}
+
+.name-head {
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 2px 4px rgba(255, 140, 0, 0.3);
+}
+
+.name-tail {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.business__navbar-actions {
+    margin-right: 1.5rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.business__navbar-action-icons {
+    margin-right: 0.75rem;
+}
+
+.vertical-line {
+    border-left: 1px solid var(--text-dark);
+    height: 60px;
+    margin: 0 10px;
+    display: inline-block;
+}

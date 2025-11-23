@@ -1,0 +1,17 @@
+.cards-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #f8f8f8;
+}
+
+.cards-container > Card {
+    width: 25%;
+}
+
+.card {
+    width: '345px';
+    height: '245px';
+  
+    
+}

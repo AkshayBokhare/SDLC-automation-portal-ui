@@ -1,0 +1,100 @@
+#dialog-description {
+    font-weight: 400 !important;
+    color: var(--text-light) !important;
+}
+
+#brd-doc-upload {
+    margin-top: 16px;
+    padding: 40px 16px;
+    border: 2px dashed #99A1AF;
+    border-radius: 10px;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    cursor: pointer;
+}
+
+#docType {
+    color: #99A1AF;
+}
+
+#brd-doc-upload>#uploadIcon {
+    color: #99A1AF !important;
+}
+
+#upload-warning {
+    margin-top: 24px;
+    padding: 20px 16px;
+    border: 1px solid #2078E5;
+    border-radius: 10px;
+    background-color: #EFF6FF;
+}
+
+.Dialog__actions {
+    margin: 0 16px 16px 0;
+}
+
+.Dialog__actions>.MuiButton-root {
+    text-transform: capitalize !important;
+    font-weight: 600 !important;
+    margin-left: 16px !important;
+}
+
+.action-button.MuiButton-contained {
+    background-color: #fff !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+}
+
+.blue.MuiButton-contained {
+    color: #2078E5 !important;
+}
+
+.black.MuiButton-contained {
+    color: #000 !important;
+}
+
+#doc-upload.MuiButton-contained.Mui-disabled {
+    background-color: #94BCFF !important;
+    color: #fff !important;
+    font-weight: 600 !important;
+    text-transform: capitalize !important;
+    display: flex !important;
+}
+
+#doc-upload.MuiButton-contained {
+    background-color: #2078E5 !important;
+    color: #fff !important;
+    font-weight: 600 !important;
+    text-transform: capitalize !important;
+}
+.loader-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(2px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999 !important;
+    /* <-- FIX */
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #ddd;
+    border-top-color: #1976d2;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

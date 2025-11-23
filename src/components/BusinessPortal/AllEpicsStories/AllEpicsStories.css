@@ -1,0 +1,208 @@
+/* ----- MAIN PAGE LAYOUT ----- */
+.page-wrapper {
+    margin-left: 10px;
+    /* space for sidebar */
+    padding: 10px 10px;
+    min-height: 100vh;
+    background-color: #f3f3f3;
+    font-family: "Inter", sans-serif;
+    margin-top: 12px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* ----- SEARCH & FILTER ROW ----- */
+.filter-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.filter-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #f6f7f9;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 10px 14px;
+    width: 350px;
+}
+
+.search-icon {
+    font-size: 16px;
+    margin-right: 8px;
+    color: #9ca3af;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    width: 100%;
+    background: transparent;
+    font-size: 14px;
+}
+
+/* Dropdown */
+.status-dropdown {
+    background: #f6f7f9;
+    border: 1px solid #e5e7eb;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    min-width: 140px;
+}
+
+/* ----- EPIC CARD ----- */
+.epic-card {
+    background: white;
+    padding: 22px 26px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.epic-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.epic-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.epic-description {
+    color: #6b7280;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+/* Status Tag */
+.status-badge {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-badge.done {
+    background: #d1fae5;
+    color: #059669;
+}
+
+/* .status-badge["in progress"] {
+    background: #fef3c7;
+    color: #f59e0b;
+} */
+
+/* ----- PROGRESS BAR ----- */
+.progress-wrapper {
+    margin-top: 10px;
+    background: #e5e7eb;
+    height: 8px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #22c55e;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.progress-text {
+    margin-left: 6px;
+    font-size: 12px;
+    color: #4b5563;
+}
+
+/* Toggle button */
+.toggle-btn {
+    background: #f1f5f9;
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.toggle-btn:hover {
+    background: #e2e8f0;
+}
+
+/* ----- STORY LIST ----- */
+.story-list {
+    margin-top: 16px;
+    padding-left: 18px;
+    border-left: 3px solid #e5e7eb;
+}
+
+.story-item {
+    margin-bottom: 14px;
+}
+
+.story-header {
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 8px 0;
+}
+
+.story-header:hover {
+    color: #2563eb;
+}
+
+/* ----- SUBTASK BOX ----- */
+.subtask-section {
+    margin-top: 10px;
+    padding-left: 14px;
+}
+
+.subtask-box {
+    background: #f8fafc;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 12px;
+}
+
+.subtask-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.subtask-status {
+    background: #e5e7eb;
+    margin-top: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    width: fit-content;
+}
+
+.no-story,
+.no-subtask {
+    color: #6b7280;
+    font-size: 14px;
+    margin-top: 6px;
+}

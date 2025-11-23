@@ -1,0 +1,59 @@
+.updateCardContainer {
+padding: 22px;
+  font-family: Inter, system-ui, Arial;
+  border-radius: 10px;
+}
+
+.topRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+}
+
+.updateCardAvatar {
+  background-color: #1976d2;
+  color: white;
+  width: 56px;
+  height: 56px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.summaryInput .MuiInputBase-input {
+  font-size: 20px;
+  font-weight: 700;
+  width: 745;
+}
+
+.metaRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ticketIdValue {
+  background: #ececec;
+  padding: 3px 6px;
+  border-radius: 6px;
+}
+
+.section {
+  margin-top: 16px;
+}
+
+.sectionTitle {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.saveBtnArea {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.divider {
+  border-top: 1px solid #e5e7eb;
+  margin: 16px 0;
+}

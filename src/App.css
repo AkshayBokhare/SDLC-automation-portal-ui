@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global gradient theme variables */
+:root {
+  --primary-gradient: linear-gradient(90deg, #ff8c00, #ff5722);
+  --primary-gradient-reverse: linear-gradient(90deg, #ff5722, #ff8c00);
+  --primary-orange: #ff8c00;
+  --primary-red: #ff5722;
+  --text-dark: #333;
+  --text-light: #666;
+  --background-light: #f8f9fa;
+  --shadow-light: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.15);
+  --shadow-heavy: 0 8px 32px rgba(0, 0, 0, 0.2);
+  --border-radius: 12px;
+  --border-radius-large: 16px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}

@@ -1,0 +1,14 @@
+.heading {
+    font-size: 70px;
+    background-color: rgb(0, 255, 255);
+}
+
+.business-component {
+    display: flex;
+}
+
+.business-content {
+    /* margin-left: 200px; */
+    width: calc(100% - 200px);
+    box-sizing: border-box;
+}

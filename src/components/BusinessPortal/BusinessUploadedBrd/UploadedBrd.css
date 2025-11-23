@@ -1,0 +1,116 @@
+.brd__container {
+    border-radius: 12px !important;
+    padding: 16px !important;
+    display: flex !important;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 24px !important;
+}
+
+.brd__container-info {
+    padding-top: 16px !important;
+    width: 100% !important;
+}
+
+.brd-doc-actions {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.brd-headers {
+    font-size: 700 !important;
+}
+
+.brd-headers>div {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start;
+    gap: 8px !important;
+    /* outline: 1px solid #000; */
+}
+
+.MuiTypography-h6.MuiTypography-gutterBottom {
+    margin-bottom: 16px !important;
+    font-weight: 600 !important;
+}
+
+.MuiTypography-h5 {
+    font-size: 32px !important;
+    font-weight: 500 !important;
+}
+
+.MuiChip-label {
+    padding: 6px 16px !important;
+    border-radius: 4px !important;
+    background-color: #7786a6 !important;
+    color: #fff !important;
+}
+
+.brd-buttons>Button {
+    text-transform: capitalize !important;
+    padding: 5px 24px !important;
+}
+
+.MuiButton-outlined {
+    border-color: var(--text-dark) !important;
+    font-weight: 600 !important;
+    color: var(--text-dark) !important;
+}
+
+.MuiButton-contained {
+    border: transparent !important;
+    font-weight: 600 !important;
+    color: #fff !important;
+    background-color: #2078e5 !important;
+}
+
+.brd-doc-info {
+    width: 60% !important;
+    margin-top: 16px !important;
+    padding: 16px !important;
+    border: 1px solid #4CAF50 !important;
+    background-color: #E9F5E9 !important;
+    border-radius: 8px !important;
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+    gap: 16px !important;
+}
+
+.brd-doc-name {
+    width: 100% !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brd-doc-name .MuiTypography-h6 {
+    margin-bottom: 4px !important;
+}
+
+.MuiTypography-subtitle2 {
+    width: fit-content !important;
+    height: 60% !important;
+    border-bottom: 1px solid var(--text-dark);
+    cursor: pointer;
+}
+
+.MuiTypography-subtitle1 {
+    font-size: medium !important;
+    font-weight: 500 !important;
+}
+
+@media (max-width: 900px) {
+    .brd-doc-actions {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+        align-items: stretch !important;
+        gap: 16px !important;
+    }
+
+    .brd-doc-info {
+        width: 90% !important;
+    }
+}

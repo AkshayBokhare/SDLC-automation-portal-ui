@@ -1,0 +1,90 @@
+.recent-projects {
+background-color: #f8f8f8;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.recent-projects h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.projects-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.projects-table th,
+.projects-table td {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.projects-table th {
+    color: #555;
+    font-weight: 700;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: 500;
+    color: #fff;
+    font-size: 13px;
+}
+
+.status.in-progress {
+    background-color: #f4b400;
+}
+
+.status.review {
+    background-color: #fbbc04;
+}
+
+.status.completed {
+    background-color: #34a853;
+}
+
+.status.planning {
+    background-color: #5f6368;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 13px;
+    color: #fff;
+}
+
+.badge.approved {
+    background-color: #34a853;
+}
+
+.badge.pending {
+    background-color: #fbbc04;
+}
+
+.badge.draft {
+    background-color: #5f6368;
+}
+
+.badge.synced {
+    background-color: #34a853;
+}
+
+.badge.not-synced {
+    background-color: #5f6368;
+}
+
+.actions {
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+}

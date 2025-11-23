@@ -1,0 +1,58 @@
+/* Drawer container */
+.sidebar-paper {
+    width: 260px !important;
+    border: none !important;
+    box-sizing: border-box;
+    padding-top: 10px;
+
+    /* top: 92px !important; */
+    /* position: fixed !important; */
+    position: relative !important;
+    height: calc(100% - 92px);
+}
+
+/* Drawer content box */
+.sidebar-box {
+    background-color: #f3f3f3;
+    height: 100%;
+    padding-top: 10px;
+    border-radius: 5px;
+}
+
+/* Default menu item */
+.menu-item {
+    border-radius: 10px !important;
+    margin: 4px 10px !important;
+    transition: background-color 0.2s ease;
+}
+
+.menu-item:hover {
+    background-color: #f5f7ff !important;
+}
+
+/* Active item style */
+.menu-item.active {
+    background-color: #f0f4ff !important;
+}
+
+/* Icons */
+.menu-icon {
+    color: #000;
+    font-size: 20px;
+    min-width: 40px;
+}
+
+.menu-icon.active-icon {
+    color: #2563eb;
+}
+
+/* Text */
+.menu-text {
+    color: black;
+    font-weight: bold;
+}
+
+.menu-text.active-text {
+    color: #2563eb;
+    font-weight: 700;
+}

@@ -1,0 +1,104 @@
+#landing-dialog {
+    padding: 8px !important;
+}
+
+#landing-dialog .MuiDialog-paper {
+    width: 1250px !important;
+    max-width: none !important;
+    border-radius: 10px !important;
+}
+
+#dialog-head {
+    display: flex;
+    align-items: center;
+    margin: 0 24px !important;
+}
+
+.header-icon {
+    outline: 16px solid #fff;
+    border: 1px solid #fff;
+    border-radius: 14px !important;
+    width: fit-content;
+    padding: 16px !important;
+    margin: 8px !important;
+    background: linear-gradient(180deg, #51a2ff, #615fff) !important;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+        rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+        rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.header-icon>svg,
+.switch-icon>svg {
+    display: block !important;
+    color: #fff !important;
+    background: transparent !important;
+}
+
+#horizontal-break {
+    width: 95% !important;
+    height: 4px !important;
+    margin: 24px auto !important;
+    background: linear-gradient(90deg, #2b7fff 0%, #615fff 50%, #ad46ff 100%);
+    border-radius: 3px !important;
+}
+
+#dialog-content {
+    margin: 0 24px !important;
+}
+
+.decision-cards {
+    width: 600px !important;
+    height: 350px !important;
+    margin-bottom: 24px !important;
+    padding-left: 16px !important;
+    border: 2px solid #bedbff !important;
+    border-radius: 16px !important;
+    box-shadow: 0px 20px 25px -5px #0000001a !important;
+}
+
+.switch-icon {
+    border: 1px solid #fff;
+    border-radius: 16px !important;
+    width: fit-content;
+    padding: 16px !important;
+    margin: 8px 0 !important;
+    box-shadow: 0px 4px 6px -4px #0000001a !important;
+}
+
+.left {
+    background: linear-gradient(135deg, #2b7fff 0%, #4f39f6 100%) !important;
+}
+
+.right {
+    background: linear-gradient(135deg, #4f39f6 0%, #9810fa 100%) !important;
+}
+
+.MuiButton-text {
+    width: fit-content !important;
+    text-transform: capitalize !important;
+    color: #615fff !important;
+}
+
+.dialog-chip {
+    background: #dbeafe !important;
+}
+
+#dialog-footer {
+    margin: 0 24px !important;
+    margin-bottom: 32px !important;
+    padding: 16px !important;
+    border-radius: 10px !important;
+    background: #bedbff80 !important;
+    box-shadow: 0px 20px 25px -5px #0000001A !important;
+}
+
+#footer-message {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: 16px !important;
+}
+
+#footer-message svg {
+    color: #615fff !important;
+}
